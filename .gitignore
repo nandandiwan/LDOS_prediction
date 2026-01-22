@@ -1,0 +1,25 @@
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large simulation outputs
+**/*.hdf5
+**/*.h5
+
+# Keep lightweight extracted LDOS exports
+!**/*.ldos.npz
+
+# Optional large output folders (uncomment if needed)
+# **/outputs/
+# **/device_outputs/
+# **/rough_ldos_outputs/
+
+electric_field_on_silicon/defect_applied_field/
+electric_field_on_silicon/defect_no_field/
+electric_field_on_silicon/graphene tests/
