@@ -1,3 +1,7 @@
 *.log
 test/
 nanostructures/
+
+electric_field_on_silicon/defect_applied_field/
+electric_field_on_silicon/defect_no_field/
+"electric_field_on_silicon/graphene tests"
